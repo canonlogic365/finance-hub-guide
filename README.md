@@ -1,16 +1,16 @@
-# Sister Financial Hub — Guided Walkthrough
+# Sister Financial Hub Guided Walkthrough
 
-Interactive zoomed-in walkthrough of the 8-tab **Sister Financial Hub** Google Sheet. Every name, balance, and account label is **illustrative sample data** so formulas, charts, and totals can be explored safely.
+Interactive zoomed-in walkthrough of the 8-tab **Sister Financial Hub** Google Sheet. The grid uses the live sheet's tab names, cell coordinates, headers, formulas, and colors. Dollar figures are **illustrative sample numbers**, not real personal data.
 
 Live site (GitHub Pages): [https://canonlogic365.github.io/finance-hub-guide/](https://canonlogic365.github.io/finance-hub-guide/)
 
 ## What you can do
 
-- Take the 12-step **Guided Tour**. Each step switches to the right tab, zooms in on the target cells, dims the rest of the sheet, and shows a callout beside the spotlight.
-- Use **Explore Mode** to switch tabs freely and edit light-blue sample cells. The Big Look Dashboard recalculates live.
-- Click **Reset Sample Numbers** to restore the original sample workbook.
+- Take the 12-step **Guided Tour**. Each step switches to the right tab, zooms in on the target cells, dims the rest of the sheet, and shows the real formula in the fx bar when a formula cell is in focus.
+- Use **Explore Mode** to switch tabs freely and edit light-blue sample cells. Dashboard KPIs, the asset chart, and dependent formulas recalculate live.
+- Click **Reset Sample Data** to restore the original sample workbook.
 
-Light-blue cells are inputs. White/gray cells are formulas.
+Light-blue cells are inputs. White cells are formulas.
 
 ## Local development
 
