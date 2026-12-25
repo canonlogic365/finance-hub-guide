@@ -1,5 +1,5 @@
 import { SheetsIcon } from './SheetsIcon'
-import { useHub } from '../state/HubContext'
+import { useWorkbook } from '../state/WorkbookContext'
 
 export function TopBar({
   tourActive,
@@ -10,12 +10,8 @@ export function TopBar({
   onStartTour: () => void
   onExplore: () => void
 }) {
-  const { selected, resetSample } = useHub()
-  const formulaText = selected
-    ? selected.kind === 'formula'
-      ? (selected.formula ?? selected.raw)
-      : selected.raw
-    : ''
+  const { selected, resetSample, engine } = useWorkbook()
+  const formulaText = selected ? engine.formulaText(selected.tab, selected.address) : ''
 
   return (
     <header className="top-bar">
@@ -26,7 +22,7 @@ export function TopBar({
             <div className="brand-kicker">Google Sheets walkthrough</div>
             <h1>Sister Financial Hub</h1>
           </div>
-          <span className="sample-badge">Illustrative Sample Data</span>
+          <span className="sample-badge">Illustrative Sample Numbers</span>
         </div>
         <div className="top-actions">
           <div className="mode-toggle" role="group" aria-label="Walkthrough mode">
@@ -46,7 +42,7 @@ export function TopBar({
             </button>
           </div>
           <button type="button" className="reset-btn" onClick={resetSample}>
-            Reset Sample Numbers
+            Reset Sample Data
           </button>
         </div>
       </div>

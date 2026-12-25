@@ -310,7 +310,7 @@ export function TourOverlay({
           </button>
         </div>
         <button type="button" className="exit-link" onClick={onExit}>
-          Exit to Explore Mode
+          Skip
         </button>
       </aside>
     </div>
